@@ -18,9 +18,9 @@
 
 <img aling="left" alt="php" src="https://img.shields.io/badge/-PHP-%238892BF.svg?style=for-the-badge&logo=php&logoColor=black" />
 
-<img aling="left" alt="csharp" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=unity&logoColor=white" />
+<img align="left" alt="csharp" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=unity&logoColor=white" />
 
-<img aling="left" alt="dotnet" src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" />
+<img align="left" alt="dotnet" src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" />
 
 <img align="left" alt="postgresql" src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" />
 

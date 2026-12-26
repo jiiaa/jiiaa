@@ -30,11 +30,11 @@
 
 <img align="left" alt="docker" src="https://img.shields.io/badge/-DOCKER-%232496ed.svg?style=for-the-badge&logo=docker&logoColor=white" />
 
-<img align="left" alt="aws" src="https://img.shields.io/badge/Amazon%20AWS-%23232F3E.svg?style=for-the-badge&logo=aws&logoColor=white" />
+<img align="left" alt="aws" src="https://img.shields.io/badge/Amazon%20AWS-%23232F3E.svg?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
 
 <br>
 <br>
-<img align="left" alt="azure" src="https://img.shields.io/badge/Cloud-Microsoft%20Azure-0078D4?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+<img align="left" alt="azure" src="https://img.shields.io/badge/Cloud-Microsoft%20Azure-0078D4?style=for-the-badge&logo=azure&logoColor=white" />
 
 <img align="left" alt="googlecloudplatform" src="https://img.shields.io/badge/Google%20Cloud-4285F4?&style=for-the-badge&logo=Google%20Cloud&logoColor=white" />
 <br>

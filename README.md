@@ -17,7 +17,7 @@
 <img align="left" alt="css3" src="https://img.shields.io/badge/-CSS3-%23264de4.svg?style=for-the-badge&logo=css3&logoColor=white" />
 
 <img aling="left" alt="php" src="https://img.shields.io/badge/-PHP-%238892BF.svg?style=for-the-badge&logo=php&logoColor=black" />
-<br>
+
 <img align="left" alt="csharp" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=unity&logoColor=white" />
 
 <img align="left" alt="dotnet" src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" />
@@ -35,3 +35,5 @@
 <img align="left" alt="azure" src="https://img.shields.io/badge/Cloud-Microsoft%20Azure-0078D4?style=for-the-badge&logo=amazon-aws&logoColor=white" />
 
 <img align="left" alt="googlecloudplatform" src="https://img.shields.io/badge/Google%20Cloud-4285F4?&style=for-the-badge&logo=Google%20Cloud&logoColor=white" />
+<br>
+<br>

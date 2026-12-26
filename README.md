@@ -15,9 +15,9 @@
 <img align="left" alt="html5" src="https://img.shields.io/badge/-HTML5-%23e34c26.svg?style=for-the-badge&logo=html5&logoColor=white" />
 
 <img align="left" alt="css3" src="https://img.shields.io/badge/-CSS3-%23264de4.svg?style=for-the-badge&logo=css3&logoColor=white" />
-<br>
-<img aling="left" alt="php" src="https://img.shields.io/badge/-PHP-%238892BF.svg?style=for-the-badge&logo=php&logoColor=black" />
 
+<img aling="left" alt="php" src="https://img.shields.io/badge/-PHP-%238892BF.svg?style=for-the-badge&logo=php&logoColor=black" />
+<br>
 <img align="left" alt="csharp" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=unity&logoColor=white" />
 
 <img align="left" alt="dotnet" src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" />
@@ -29,9 +29,9 @@
 <img align="left" alt="cypress" src="https://img.shields.io/badge/-cypress-%23162332.svg?style=for-the-badge&logo=cypress&logoColor=white" />
 
 <img align="left" alt="docker" src="https://img.shields.io/badge/-DOCKER-%232496ed.svg?style=for-the-badge&logo=docker&logoColor=white" />
-<br>
-<img align="left" alt="aws" src="https://img.shields.io/badge/Amazon%20AWS-%23232F3E.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" />
 
+<img align="left" alt="aws" src="https://img.shields.io/badge/Amazon%20AWS-%23232F3E.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+<br>
 <img align="left" alt="azure" src="https://img.shields.io/badge/Cloud-Microsoft%20Azure-0078D4?style=for-the-badge&logo=amazon-aws&logoColor=white" />
 
 <img align="left" alt="googlecloudplatform" src="https://img.shields.io/badge/Google%20Cloud-4285F4?&style=for-the-badge&logo=Google%20Cloud&logoColor=white" />
